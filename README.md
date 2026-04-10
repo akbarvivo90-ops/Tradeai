@@ -1,0 +1,2 @@
+# Tradeai
+botai
